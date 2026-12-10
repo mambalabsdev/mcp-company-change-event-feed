@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-company-change-event-feed"
+        "@mambalabsdev/mcp-company-change-event-feed@1.4.2"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
