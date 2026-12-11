@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.mambabuilt/mcp-company-change-event-feed",
   "description": "Detect company changes across hiring, tech stack, funding, and firmographics. Returns only deltas.",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "repository": {
     "url": "https://github.com/mambalabsdev/mcp-company-change-event-feed",
     "source": "github"
@@ -24,6 +24,12 @@
           "format": "string"
         }
       ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.mambabuilt.com/company-change-event-feed/mcp"
     }
   ]
 }
